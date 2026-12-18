@@ -8,7 +8,7 @@
 ## 📑 Aurkibidea
 
 1. [🏠 Pisukide](#-pisukide)
-   * [🛠️ Teknologia](#️-teknologia)
+   * [Teknologia](#️-teknologia)
    * [🚀 Instalazioa eta Abiaraztea](#-instalazioa-eta-abiaraztea)
    * [🔗 Sarbideak eta Demo Erabiltzaileak](#-sarbideak-eta-demo-erabiltzaileak)
    * [🛣️ Bideen Dokumentazioa (Routes)](#️-bideen-dokumentazioa-routes)
