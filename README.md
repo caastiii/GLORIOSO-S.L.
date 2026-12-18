@@ -41,7 +41,7 @@ Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastua
 * **Backend:** Laravel
 * **ERP / Datu-basea:** Odoo (`pisukide_oinarria`, `pisukide_zereginak`, `pisukide_gastuak`)
 * **Ingurunea:** Docker & Docker Compose
-* **Testing:** Pest & Vitest
+* **Probak / testak:** Pest & Vitest
 
 ## 🚀 Instalazioa eta Abiaraztea
 
