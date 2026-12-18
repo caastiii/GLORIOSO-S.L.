@@ -8,9 +8,22 @@
 
 ## 📑 Aurkibidea
 
-| 1. [🏠 Pisukide](#-pisukide) | 2. [📝 Proiektuaren Balorazioa eta Ondorioak](#-proiektuaren-balorazioa-eta-ondorioak) |
-| :--- | :--- |
-| • [🔗 Kudeaketa eta Diseinu Estekak](#-kudeaketa-eta-diseinu-estekak)<br>• [🛠️ Teknologia](#️-teknologia)<br>• [🔄 Taldearen Antolaketa (Scrum)](#-taldearen-antolaketa-scrum)<br>• [🚀 Instalazioa eta Abiaraztea](#-instalazioa-eta-abiaraztea)<br>• [🌐 Sarbideak eta Demo Erabiltzaileak](#-sarbideak-eta-demo-erabiltzaileak)<br>• [🛣️ Bideen Dokumentazioa (Routes)](#️-bideen-dokumentazioa-routes)<br>• [🧪 Testak eta Kalitate-kontrolak](#-testak-eta-kalitate-kontrolak) | • [Zer aldatu dugu hasierako planteamendutik](#zer-aldatu-dugu-hasierako-planteamendutik)<br>• [Izan ditugun arazo eta erroreak](#izan-ditugun-arazo-eta-erroreak)<br>• [Konponketak eta soluzioak](#konponketak-eta-soluzioak)<br>• [Gure ondorioak: zer ikasi dugu](#gure-ondorioak-zer-ikasi-dugu) |
+## 📑 Aurkibidea
+
+1. [🏠 Pisukide](#-pisukide)
+   * [🔗 Kudeaketa eta Diseinu Estekak](#-kudeaketa-eta-diseinu-estekak)
+   * [🛠️ Teknologia](#️-teknologia)
+   * [🔄 Taldearen Antolaketa (Scrum)](#-taldearen-antolaketa-scrum)
+   * [🚀 Instalazioa eta Abiaraztea](#-instalazioa-eta-abiaraztea)
+   * [🌐 Sarbideak eta Demo Erabiltzaileak](#-sarbideak-eta-demo-erabiltzaileak)
+   * [🛣️ Bideen Dokumentazioa (Routes)](#️-bideen-dokumentazioa-routes)
+   * [🧪 Testak eta Kalitate-kontrolak](#-testak-eta-kalitate-kontrolak)
+2. [📝 Proiektuaren Balorazioa eta Ondorioak](#-proiektuaren-balorazioa-eta-ondorioak)
+   * [Zer aldatu dugu hasierako planteamendutik](#zer-aldatu-dugu-hasierako-planteamendutik)
+   * [Izan ditugun arazo eta erroreak](#izan-ditugun-arazo-eta-erroreak)
+   * [Konponketak eta soluzioak](#konponketak-eta-soluzioak)
+   * [Gure ondorioak: zer ikasi dugu](#gure-ondorioak-zer-ikasi-dugu)
+
 
 ---
 
