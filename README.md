@@ -5,8 +5,6 @@
 ### 👤 **Oxel** Lorente Osa.
 ---
 
-
-
 # 🏠 Pisukide
 
 Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastuak eta koordinazioa modu bateratuan kudeatzeko web aplikazioa.
@@ -64,23 +62,18 @@ Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastua
 ---
 
 > [!IMPORTANT]
-> Morado: Datos clave.
 > ## ZER ALDATU DUGU HASIERAKO PLANTEAMENDUTIK
 
 > [!CAUTION]
-> Rojo: Peligros o errores críticos.
 > ## IZAN DITUGUN ERRORE LARRIAK
 
 > [!WARNING]
-> Amarillo: Advertencias.
 > ## IZAN DITUGUN ARAZOAK
 
 > [!TIP]
-> Verde: Consejos útiles.
 > ## KONPONKETAK / SOLUZIOAK
 
 > [!NOTE]
-> Azul: Información destacada.
 > ## GURE ONDORIOAK, ZER IKASI DUGU
 ---
 ```diff
