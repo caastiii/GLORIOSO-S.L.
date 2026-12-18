@@ -1,4 +1,9 @@
-# GLORIOSO S.L.
+<h1>
+  <img src="LOGO.png" alt="Logo Glorioso S.L." width="40" align="center" />
+  GLORIOSO S.L.
+</h1>
+
+
 ### 👥 <ins>TALDEKIDEAK:</ins>
 * 👤 **Eleder** Uribelarrea Dorado.
 * 👤 **Jokin** Castillejo Rubio.
