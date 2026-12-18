@@ -19,3 +19,8 @@
 
 > [!CAUTION]
 > Rojo: Peligros o errores críticos.
+
+```diff
++ Este texto aparecerá con fondo/letra verde
+- Este texto aparecerá con fondo/letra roja
+```
