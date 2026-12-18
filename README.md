@@ -5,26 +5,25 @@
 ### 👤 **Oxel** Lorente Osa.
 ---
 
-> [!NOTE]
-> Azul: Información destacada.
-> ## ZER IKASI DUGU
-
 > [!IMPORTANT]
 > Morado: Datos clave.
 > ## ZER ALDATU DUGU HASIERAKO PLANTEAMENDUTIK
-
-> [!WARNING]
-> Amarillo: Advertencias.
-> ## IZAN DITUGUN ARAZOAK
 
 > [!CAUTION]
 > Rojo: Peligros o errores críticos.
 > ## IZAN DITUGUN ERRORE LARRIAK
 
+> [!WARNING]
+> Amarillo: Advertencias.
+> ## IZAN DITUGUN ARAZOAK
+
 > [!TIP]
 > Verde: Consejos útiles.
 > ## KONPONKETAK / SOLUZIOAK
 
+> [!NOTE]
+> Azul: Información destacada.
+> ## ZER IKASI DUGU
 
 ```diff
 + Este texto aparecerá con fondo/letra verde
