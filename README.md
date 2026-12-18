@@ -30,6 +30,3 @@
 - Este texto aparecerá con fondo/letra roja
 ```
 
-
-
-$${\color{red}Texto \space en \space rojo} \space y \space {\color{blue}texto \space en \space azul}$$
