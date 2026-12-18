@@ -85,4 +85,4 @@ Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastua
 
 ## 👥 Taldea
 * **Taldearen izena:** [GLORIOSO-S.L.]
-* **Kideak:** [Izena 1], [Izena 2]
+* **Kideak:** [👤 Eleder Uribelarrea Dorado], [👤 Jokin Castillejo Rubio] eta [👤 Oxel Lorente Osa.].
