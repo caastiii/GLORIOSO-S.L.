@@ -1,4 +1,5 @@
 # GLORIOSO-S.L.
-## Proba 1
-### Proba 2
-#### Proba 3
+## <ins>Taldekideak:</ins>
+### 👤 **Eleder** Uribelarrea Dorado.
+### 👤 **Jokin** Castillejo Rubio.
+### 👤 **Oxel** Lorente Osa.
