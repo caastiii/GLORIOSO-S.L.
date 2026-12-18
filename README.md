@@ -21,6 +21,12 @@
    * [Gure ondorioak, zer ikasi dugu](#gure-ondorioak-zer-ikasi-dugu)
 
 
+| Columna 1 | Columna 2 |
+| :--- | :--- |
+| Dato 1A | Dato 1B |
+| Dato 2A | Dato 2B |
+
+
 # 🏠 Pisukide
 
 Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastuak eta koordinazioa modu bateratuan kudeatzeko web aplikazioa.
