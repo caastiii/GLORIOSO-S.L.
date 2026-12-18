@@ -24,3 +24,10 @@
 + Este texto aparecerá con fondo/letra verde
 - Este texto aparecerá con fondo/letra roja
 ```
+
+
+
+| Tecnología | Nivel |
+| :--- | :--- |
+| Python | ![Python](https://shields.io) |
+| HTML | ![HTML](https://shields.io) |
