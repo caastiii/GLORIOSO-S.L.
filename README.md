@@ -84,5 +84,5 @@ Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastua
 * **Frontend (Vitest):** `docker compose exec app npm run test`
 
 ## 👥 Taldea
-* **Taldearen izena:** [Taldearen izena]
+* **Taldearen izena:** [GLORIOSO-S.L.]
 * **Kideak:** [Izena 1], [Izena 2]
