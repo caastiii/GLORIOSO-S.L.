@@ -10,6 +10,9 @@
 
 > [!TIP]
 > Verde: Consejos útiles.
+> aaaaaaaaaaaaaaaaaa
+> # afolfd
+> ##osfkpsadmfs
 
 > [!IMPORTANT]
 > Morado: Datos clave.
