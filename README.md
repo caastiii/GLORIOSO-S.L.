@@ -1,44 +1,56 @@
 # GLORIOSO-S.L.
 ### 👥 <ins>TALDEKIDEAK:</ins>
-### 👤 **Eleder** Uribelarrea Dorado.
-### 👤 **Jokin** Castillejo Rubio.
-### 👤 **Oxel** Lorente Osa.
+* 👤 **Eleder** Uribelarrea Dorado.
+* 👤 **Jokin** Castillejo Rubio.
+* 👤 **Oxel** Lorente Osa.
+
 ---
 
 ## 📑 Aurkibidea
 
-1. [Pisukide](#-pisukide)
-   * [Teknologia](#️-teknologia)
-   * [Instalazioa eta Abiaraztea](#-instalazioa-eta-abiaraztea)
-   * [Sarbideak eta Demo Erabiltzaileak](#-sarbideak-eta-demo-erabiltzaileak)
-   * [Bideen Dokumentazioa (Routes)](#️-bideen-dokumentazioa-routes)
-   * [Testak Exekutatu](#-testak-exekutatu)
-2. [Proiektuaren Balorazioa eta Ondorioak](#zer-aldatu-dugu-hasierako-planteamendutik)
-   * [Zer aldatu dugu hasierako planteamendutik](#zer-aldatu-dugu-hasierako-planteamendutik)
-   * [Izan ditugun errore larriak](#izan-ditugun-errore-larriak)
-   * [Izan ditugun arazoak](#izan-ditugun-arazoak)
-   * [Konponketak / Soluzioak](#konponketak--soluzioak)
-   * [Gure ondorioak, zer ikasi dugu](#gure-ondorioak-zer-ikasi-dugu)
+| 1. [🏠 Pisukide](#-pisukide) | 2. [📝 Proiektuaren Balorazioa eta Ondorioak](#-proiektuaren-balorazioa-eta-ondorioak) |
+| :--- | :--- |
+| • [🔗 Kudeaketa eta Diseinu Estekak](#-kudeaketa-eta-diseinu-estekak)<br>• [🛠️ Teknologia](#️-teknologia)<br>• [🔄 Taldearen Antolaketa (Scrum)](#-taldearen-antolaketa-scrum)<br>• [🚀 Instalazioa eta Abiaraztea](#-instalazioa-eta-abiaraztea)<br>• [🌐 Sarbideak eta Demo Erabiltzaileak](#-sarbideak-eta-demo-erabiltzaileak)<br>• [🛣️ Bideen Dokumentazioa (Routes)](#️-bideen-dokumentazioa-routes)<br>• [🧪 Testak eta Kalitate-kontrolak](#-testak-eta-kalitate-kontrolak) | • [Zer aldatu dugu hasierako planteamendutik](#zer-aldatu-dugu-hasierako-planteamendutik)<br>• [Izan ditugun arazo eta erroreak](#izan-ditugun-arazo-eta-erroreak)<br>• [Konponketak eta soluzioak](#konponketak-eta-soluzioak)<br>• [Gure ondorioak: zer ikasi dugu](#gure-ondorioak-zer-ikasi-dugu) |
 
 ---
 
 # 🏠 Pisukide
 
-Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastuak eta koordinazioa modu bateratuan kudeatzeko web aplikazioa.
+Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastuak eta koordinazioa modu bateratuan kudeatzeko web aplikazio integrala. *(3 kideko taldea garenez, aukerako istorio guztiak —PK-16tik PK-20ra— garatuko ditugu).*
+
+## 🔗 Kudeaketa eta Diseinu Estekak
+* **GitHub Projects (Backlog eta Taula):** `[Sartu GitHub Projects-en esteka]`
+* **Figma (Diseinu-sistema eta Prototipoa):** `[Sartu Figmako esteka]`
+* **Dokumentazioa eta Aktak:** `/docs` karpetan eskuragarri.
 
 ## 🛠️ Teknologia
-* **Frontend:** React + Inertia.js.
-* **Backend:** Laravel.
-* **ERP / Datu-basea:** Odoo (`pisukide_oinarria`, `pisukide_zereginak`, `pisukide_gastuak`).
-* **Ingurunea:** Docker & Docker Compose.
-* **Testak:** Pest & Vitest.
+* **Frontend:** React + Inertia.js
+* **Backend:** Laravel
+* **ERP / Datu-basea:** Odoo (`pisukide_oinarria`, `pisukide_zereginak`, `pisukide_gastuak`)
+* **Azpiegitura eta Garapen-ingurunea:** Docker, Docker Compose eta AWS (S3tik aurrera)
+* **Testak:** Pest (Laravel) & Vitest + React Testing Library (React)
+
+## 🔄 Taldearen Antolaketa (Scrum)
+Astero **Scrum Master** rola txandakatzen dugu (daily-a gidatu, taula eguneratu eta asteko akta idazteko):
+
+| Sprinta | Datak | Scrum Master |
+| :--- | :--- | :--- |
+| **Sprint 0** (Aurreproiektua) | Abe 18 - Urt 8 | `[Taldekidearen izena]` |
+| **Sprint 1** | Urt 11 - 15 | `[Taldekidearen izena]` |
+| **Sprint 2** | Urt 18 - 22 | `[Taldekidearen izena]` |
+| **Sprint 3** | Urt 25 - 29 | `[Taldekidearen izena]` |
+| **Sprint 4** | Ots 1 - 5 | `[Taldekidearen izena]` |
+| **Sprint 5** (Itxiera) | Ots 18 - 19 | `[Taldekidearen izena]` |
+
+> **AA (Adimen Artifiziala) erabilera:** Erronkako semaforo-arauak jarraitzen ditugu (S0-S1 berdean soilik; S2tik aurrera horia PR bakoitzean erregistratuta).
 
 ## 🚀 Instalazioa eta Abiaraztea
+*(Sprint 1etik aurrera exekutagarri — instalazio garbi batetik abiatuta)*
 
 1. **Errepositorioa klonatu:**
    ```bash
-   git clone <errepositorioaren-urla>
-   cd pisukide
+   git clone [Sartu hemen zuen GitHub errepositorioaren URL zehatza]
+   cd [errepositorioaren-karpeta]
    ```
 
 2. **Ingurune-aldagaiak konfiguratu:**
@@ -46,48 +58,58 @@ Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastua
    cp .env.example .env
    ```
 
-3. **Edukiontziak altxatu (instalazio garbia):**
+3. **Edukiontziak altxatu (Docker Compose):**
    ```bash
    docker compose up -d --build
    ```
 
-4. **Odoo moduluak demo datuekin instalatu/eguneratu:**
+4. **Odoo moduluak demo datuekin instalatu/eguneratu (`-u`):**
    ```bash
-   # Sartu hemen Odoo moduluak -u aukerarekin eguneratzeko komando zehatza
+   # [Sartu hemen zuen docker compose exec komandoa Odoo moduluak eguneratzeko]
    ```
 
-## 🔗 Sarbideak eta Demo Erabiltzaileak
-* **Web Aplikazioa:** `http://localhost:8000`
-* **Odoo Panela:** `http://localhost:8069`
-* **AWS Produkzioa (S3tik aurrera):** `<url-a>`
-* **Demo erabiltzailea:** `ikaslea@adibidea.eus` / `pasahitza123`
+## 🌐 Sarbideak eta Demo Erabiltzaileak
+* **Web Aplikazioa (Lokal):** `http://localhost:8000`
+* **Odoo Panela (Lokal):** `http://localhost:8069`
+* **AWS Produkzioa (S3tik aurrera):** `[Sartu AWS-ko URL publikoa]`
+* **Demo erabiltzailea:** `[Sartu demo emaila]` / `[Sartu demo pasahitza]`
 
 ## 🛣️ Bideen Dokumentazioa (Routes)
+*(Sprint bakoitzeko Planning-ean diseinatutako bideak hemen eguneratuko dira)*
 
-| Metodoa | Bidea | Inertia Orria | Props-ak | Odoo Modelo / Metodoa |
-| :--- | :--- | :--- | :--- | :--- |
-| `GET` | `/pisua` | `Flat/Dashboard` | `flat`, `members` | `pisukide.flat` (`search_read`) |
-| `POST` | `/zereginak` | - | - | `pisukide.task` (`create`) |
+| Sprint | Metodoa | Bidea (URL) | Inertia Orria | Props-ak | Odoo Modelo / Metodoa |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `S1` | `GET` | `/` | `Welcome` | `-` | `-` |
+| `S1` | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` |
 
-## 🧪 Testak Exekutatu
-* **Backend (Pest):** `docker compose exec app php artisan test`
-* **Frontend (Vitest):** `docker compose exec app npm run test`
+## 🧪 Testak eta Kalitate-kontrolak
+* **Backend testak (Pest + `assertInertia`):**
+  ```bash
+  docker compose exec app php artisan test
+  ```
+* **Frontend testak (Vitest + React Testing Library):**
+  ```bash
+  docker compose exec app npm run test
+  ```
+* **Irisgarritasuna eta SEO:** WCAG (RD 1112/2018) irizpideak betetzen ditu (Lighthouse Irisgarritasuna $\ge 90$ eta SEO $\ge 90$).
 
 ---
+
+# 📝 Proiektuaren Balorazioa eta Ondorioak
+*(Atal hau erronkan zehar eta Sprint 5eko itxieran osatuko dugu)*
 
 > [!IMPORTANT]
-> ## ZER ALDATU DUGU HASIERAKO PLANTEAMENDUTIK
+> ## Zer aldatu dugu hasierako planteamendutik
+> * [Idatzi hemen aurreproiektutik azken bertsiora egindako aldaketa nagusiak]
 
 > [!CAUTION]
-> ## IZAN DITUGUN ERRORE LARRIAK
-
-> [!WARNING]
-> ## IZAN DITUGUN ARAZOAK
+> ## Izan ditugun arazo eta erroreak
+> * [Idatzi hemen garapenean zehar sortutako blokeo edo errore garrantzitsuenak]
 
 > [!TIP]
-> ## KONPONKETAK / SOLUZIOAK
+> ## Konponketak eta soluzioak
+> * [Azaldu hemen aurreko arazoei nola egin diezun aurre]
 
 > [!NOTE]
-> ## GURE ONDORIOAK, ZER IKASI DUGU
-
----
+> ## Gure ondorioak: zer ikasi dugu
+> * [Laburbildu hemen talde mailan eta teknikoki ikasitakoa]
