@@ -5,7 +5,7 @@
 ### 👤 **Oxel** Lorente Osa.
 ---
 
-## 📑 Aurkibidea
+### 📑 Aurkibidea
 
 1. [Pisukide](#-pisukide)
    * [Teknologia](#️-teknologia)
