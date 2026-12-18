@@ -5,6 +5,23 @@
 ### 👤 **Oxel** Lorente Osa.
 ---
 
+## 📑 Aurkibidea
+
+1. [🏠 Pisukide](#-pisukide)
+   * [🛠️ Teknologia](#️-teknologia)
+   * [🚀 Instalazioa eta Abiaraztea](#-instalazioa-eta-abiaraztea)
+   * [🔗 Sarbideak eta Demo Erabiltzaileak](#-sarbideak-eta-demo-erabiltzaileak)
+   * [🛣️ Bideen Dokumentazioa (Routes)](#️-bideen-dokumentazioa-routes)
+   * [🧪 Testak Exekutatu](#-testak-exekutatu)
+   * [👥 Taldea](#-taldea)
+2. [📝 Proiektuaren Balorazioa eta Ondorioak](#zer-aldatu-dugu-hasierako-planteamendutik)
+   * [Zer aldatu dugu hasierako planteamendutik](#zer-aldatu-dugu-hasierako-planteamendutik)
+   * [Izan ditugun errore larriak](#izan-ditugun-errore-larriak)
+   * [Izan ditugun arazoak](#izan-ditugun-arazoak)
+   * [Konponketak / Soluzioak](#konponketak--soluzioak)
+   * [Gure ondorioak, zer ikasi dugu](#gure-ondorioak-zer-ikasi-dugu)
+
+
 # 🏠 Pisukide
 
 Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastuak eta koordinazioa modu bateratuan kudeatzeko web aplikazioa.
