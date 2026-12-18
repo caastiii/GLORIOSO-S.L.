@@ -6,31 +6,6 @@
 ---
 
 
----
-> [!IMPORTANT]
-> Morado: Datos clave.
-> ## ZER ALDATU DUGU HASIERAKO PLANTEAMENDUTIK
-
-> [!CAUTION]
-> Rojo: Peligros o errores críticos.
-> ## IZAN DITUGUN ERRORE LARRIAK
-
-> [!WARNING]
-> Amarillo: Advertencias.
-> ## IZAN DITUGUN ARAZOAK
-
-> [!TIP]
-> Verde: Consejos útiles.
-> ## KONPONKETAK / SOLUZIOAK
-
-> [!NOTE]
-> Azul: Información destacada.
-> ## GURE ONDORIOAK, ZER IKASI DUGU
-
-```diff
-+ Este texto aparecerá con fondo/letra verde
-- Este texto aparecerá con fondo/letra roja
-```
 
 # 🏠 Pisukide
 
@@ -86,3 +61,29 @@ Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastua
 ## 👥 Taldea
 * **Taldearen izena:** ***GLORIOSO S.L.***
 * **Kideak:** 👤 **Eleder** Uribelarrea Dorado, 👤 **Jokin** Castillejo Rubio eta 👤 **Oxel** Lorente Osa.
+---
+
+> [!IMPORTANT]
+> Morado: Datos clave.
+> ## ZER ALDATU DUGU HASIERAKO PLANTEAMENDUTIK
+
+> [!CAUTION]
+> Rojo: Peligros o errores críticos.
+> ## IZAN DITUGUN ERRORE LARRIAK
+
+> [!WARNING]
+> Amarillo: Advertencias.
+> ## IZAN DITUGUN ARAZOAK
+
+> [!TIP]
+> Verde: Consejos útiles.
+> ## KONPONKETAK / SOLUZIOAK
+
+> [!NOTE]
+> Azul: Información destacada.
+> ## GURE ONDORIOAK, ZER IKASI DUGU
+---
+```diff
++ Este texto aparecerá con fondo/letra verde
+- Este texto aparecerá con fondo/letra roja
+```
