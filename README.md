@@ -72,10 +72,6 @@ Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastua
 ## 🧪 Testak Exekutatu
 * **Backend (Pest):** `docker compose exec app php artisan test`
 * **Frontend (Vitest):** `docker compose exec app npm run test`
-
-## 👥 Taldea
-* **Taldearen izena:** ***GLORIOSO S.L.***
-* **Kideak:** 👤 **Eleder** Uribelarrea Dorado, 👤 **Jokin** Castillejo Rubio eta 👤 **Oxel** Lorente Osa.
 ---
 
 > [!IMPORTANT]
