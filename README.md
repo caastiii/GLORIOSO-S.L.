@@ -7,14 +7,13 @@
 
 ## 📑 Aurkibidea
 
-1. [🏠 Pisukide](#-pisukide)
+1. [Pisukide](#-pisukide)
    * [Teknologia](#️-teknologia)
-   * [🚀 Instalazioa eta Abiaraztea](#-instalazioa-eta-abiaraztea)
-   * [🔗 Sarbideak eta Demo Erabiltzaileak](#-sarbideak-eta-demo-erabiltzaileak)
-   * [🛣️ Bideen Dokumentazioa (Routes)](#️-bideen-dokumentazioa-routes)
-   * [🧪 Testak Exekutatu](#-testak-exekutatu)
-   * [👥 Taldea](#-taldea)
-2. [📝 Proiektuaren Balorazioa eta Ondorioak](#zer-aldatu-dugu-hasierako-planteamendutik)
+   * [Instalazioa eta Abiaraztea](#-instalazioa-eta-abiaraztea)
+   * [Sarbideak eta Demo Erabiltzaileak](#-sarbideak-eta-demo-erabiltzaileak)
+   * [Bideen Dokumentazioa (Routes)](#️-bideen-dokumentazioa-routes)
+   * [Testak Exekutatu](#-testak-exekutatu)
+2. [Proiektuaren Balorazioa eta Ondorioak](#zer-aldatu-dugu-hasierako-planteamendutik)
    * [Zer aldatu dugu hasierako planteamendutik](#zer-aldatu-dugu-hasierako-planteamendutik)
    * [Izan ditugun errore larriak](#izan-ditugun-errore-larriak)
    * [Izan ditugun arazoak](#izan-ditugun-arazoak)
@@ -72,6 +71,7 @@ Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastua
 ## 🧪 Testak Exekutatu
 * **Backend (Pest):** `docker compose exec app php artisan test`
 * **Frontend (Vitest):** `docker compose exec app npm run test`
+
 ---
 
 > [!IMPORTANT]
@@ -88,8 +88,5 @@ Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastua
 
 > [!NOTE]
 > ## GURE ONDORIOAK, ZER IKASI DUGU
+
 ---
-```diff
-+ Este texto aparecerá con fondo/letra verde
-- Este texto aparecerá con fondo/letra roja
-```
