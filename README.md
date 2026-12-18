@@ -36,7 +36,7 @@
 
 Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastuak eta koordinazioa modu bateratuan kudeatzeko web aplikazioa.
 
-## 🛠️ Teknologia-pila
+## 🛠️ Teknologia
 * **Frontend:** React + Inertia.js
 * **Backend:** Laravel
 * **ERP / Datu-basea:** Odoo (`pisukide_oinarria`, `pisukide_zereginak`, `pisukide_gastuak`)
