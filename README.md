@@ -5,19 +5,15 @@
 
 <table>
   <tr>
-    <th colspan="3">Encabezado unido (3 columnas)</th>
+    <th colspan="3">👥 TALDEKIDEAK</th>
   </tr>
   <tr>
-    <td>Columna 1</td>
-    <td>Columna 2</td>
-    <td>Columna 3</td>
+    <td align="center">👤 Eleder Uribelarrea Dorado</td>
+    <td align="center">👤 Jokin Castillejo Rubio</td>
+    <td align="center">👤 Oxel Lorente Osa</td>
   </tr>
 </table>
 
-### 👥 <ins>TALDEKIDEAK:</ins>
-* 👤 **Eleder** Uribelarrea Dorado.
-* 👤 **Jokin** Castillejo Rubio.
-* 👤 **Oxel** Lorente Osa.
 
 ---
 
