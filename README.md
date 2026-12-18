@@ -8,14 +8,6 @@
 
 ## 📑 Aurkibidea
 
-## Aurkibidea
-
-## Aurkibidea
-
-## Aurkibidea
-
-## Aurkibidea
-
 1. [Sarrera](#1-sarrera)
 2. [User profila](#2-user-profila)
 3. [Taldearen Antolaketa (Scrum)](#3-taldearen-antolaketa-scrum)
