@@ -104,7 +104,7 @@ Aplikazioaren wireframe edo zirriborroak (Figma diseinu-sistemaren oinarria):
 
 | Kolorea | Kodea | Funtzioa webgunean | Non aplikatu |
 | :--- | :--- | :--- | :--- |
-| <img src="./%23ffffffff.png" width="40" alt="#ffffffff"> | `#ffffff` | **Oinarrizko atzeko planoa (% 60)** | Orriaren atzeko plano nagusia eta testua hondo ilunen gainean. |
+| <img src="./%23ffffffff.png"> | `#ffffff` | **Oinarrizko atzeko planoa (% 60)** | Orriaren atzeko plano nagusia eta testua hondo ilunen gainean. |
 | **Urdin korporatiboa** | `#193b6a` | **Egitura eta izenburuak (% 30)** | Izenburu nagusiak (H1, H2), goiko nabigazio-barra eta ertz nabarmenak. |
 | **Urdin oso iluna** | `#0b2540` | **Irakurketa eta itxiera** | Paragrafo luzeak (beltz puruak baino gutxiago nekatzen du) eta orri-oina (*footer*). |
 | **Urdin zian bizia** | `#3fb4e5` | **Azentua eta ekintza (% 10)** | Botoi nagusiak (CTA), estekak, ikono garrantzitsuak eta hautatutako elementuak. |
