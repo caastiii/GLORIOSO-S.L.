@@ -23,7 +23,7 @@
 
 > [!NOTE]
 > Azul: Información destacada.
-> ## ZER IKASI DUGU
+> ## GURE ONDORIOAK, ZER IKASI DUGU
 
 ```diff
 + Este texto aparecerá con fondo/letra verde
