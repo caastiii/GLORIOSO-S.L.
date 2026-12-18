@@ -21,9 +21,17 @@
    * [Gure ondorioak, zer ikasi dugu](#gure-ondorioak-zer-ikasi-dugu)
 
 
-| Columna 1 | Columna 2 |
+| [Pisukide](#-pisukide) | [Proiektuaren Balorazioa eta Ondorioak](#zer-aldatu-dugu-hasierako-planteamendutik) |
 | :--- | :--- |
-| Dato 1A | Dato 1B |
+| * [Teknologia](#️-teknologia)
+   * [Instalazioa eta Abiaraztea](#-instalazioa-eta-abiaraztea)
+   * [Sarbideak eta Demo Erabiltzaileak](#-sarbideak-eta-demo-erabiltzaileak)
+   * [Bideen Dokumentazioa (Routes)](#️-bideen-dokumentazioa-routes)
+   * [Testak Exekutatu](#-testak-exekutatu) | * [Zer aldatu dugu hasierako planteamendutik](#zer-aldatu-dugu-hasierako-planteamendutik)
+   * [Izan ditugun errore larriak](#izan-ditugun-errore-larriak)
+   * [Izan ditugun arazoak](#izan-ditugun-arazoak)
+   * [Konponketak / Soluzioak](#konponketak--soluzioak)
+   * [Gure ondorioak, zer ikasi dugu](#gure-ondorioak-zer-ikasi-dugu) |
 | Dato 2A | Dato 2B |
 
 
