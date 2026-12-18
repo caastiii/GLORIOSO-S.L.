@@ -3,6 +3,16 @@
   GLORIOSO S.L.
 </h1>
 
+<table>
+  <tr>
+    <th colspan="3">Encabezado unido (3 columnas)</th>
+  </tr>
+  <tr>
+    <td>Columna 1</td>
+    <td>Columna 2</td>
+    <td>Columna 3</td>
+  </tr>
+</table>
 
 ### 👥 <ins>TALDEKIDEAK:</ins>
 * 👤 **Eleder** Uribelarrea Dorado.
