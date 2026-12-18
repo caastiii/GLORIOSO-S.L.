@@ -1,9 +1,10 @@
 <table>
   <tr>
-    <td rowspan="2" align="center" valign="middle">
-      <img src="LOGO.png" alt="Logo Glorioso S.L." width="80" />
-      <br />
-      <b>GLORIOSO S.L.</b>
+    <td rowspan="2" valign="middle">
+      <h1>
+        <img src="LOGO.png" alt="Logo Glorioso S.L." width="90" align="middle" />
+        GLORIOSO S.L.
+      </h1>
     </td>
     <th colspan="3">👥 TALDEKIDEAK</th>
   </tr>
@@ -13,6 +14,7 @@
     <td align="center">👤 Oxel Lorente Osa</td>
   </tr>
 </table>
+
 
 
 
