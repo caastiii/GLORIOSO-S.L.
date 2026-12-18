@@ -23,7 +23,7 @@
 
 ## 📑 Aurkibidea
 
-| 1. [🏠 Pisukide](#-pisukide) | 2. [📝 Proiektuaren Balorazioa eta Ondorioak](#zer-aldatu-dugu-hasierako-planteamendutik) |
+| 1. [Pisukide](#-pisukide) | 2. [Proiektuaren Balorazioa eta Ondorioak](#zer-aldatu-dugu-hasierako-planteamendutik) |
 | :--- | :--- |
 | • [Teknologia](#️-teknologia)<br>• [Instalazioa eta Abiaraztea](#-instalazioa-eta-abiaraztea)<br>• [Sarbideak eta Demo Erabiltzaileak](#-sarbideak-eta-demo-erabiltzaileak)<br>• [Bideen Dokumentazioa (Routes)](#️-bideen-dokumentazioa-routes)<br>• [🧪 Testak Exekutatu](#-testak-exekutatu) | • [Zer aldatu dugu hasierako planteamendutik](#zer-aldatu-dugu-hasierako-planteamendutik)<br>• [Izan ditugun errore larriak](#izan-ditugun-errore-larriak)<br>• [Izan ditugun arazoak](#izan-ditugun-arazoak)<br>• [Konponketak / Soluzioak](#konponketak--soluzioak)<br>• [Gure ondorioak, zer ikasi dugu](#gure-ondorioak-zer-ikasi-dugu) |
 
