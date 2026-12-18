@@ -5,6 +5,8 @@
 ### 👤 **Oxel** Lorente Osa.
 ---
 
+
+---
 > [!IMPORTANT]
 > Morado: Datos clave.
 > ## ZER ALDATU DUGU HASIERAKO PLANTEAMENDUTIK
