@@ -1,5 +1,5 @@
 # GLORIOSO-S.L.
-#### <ins>Taldekideak:</ins>
+### <ins>TALDEKIDEAK:</ins>
 ### 👤 **Eleder** Uribelarrea Dorado.
 ### 👤 **Jokin** Castillejo Rubio.
 ### 👤 **Oxel** Lorente Osa.
