@@ -109,8 +109,10 @@ Aplikazioaren wireframe edo zirriborroak (Figma diseinu-sistemaren oinarria):
 | **Egoerak (Arrakasta / Errorea)** | `#XXXXXX` / `#XXXXXX` | Zereginak eginda, saldoak, alertak |
 
 ### 6.2. Tipografia
-* **Izenburuetarako iturria:** `[Iturriaren izena, adib. Inter / Poppins]`
-* **Gorputzeko testuetarako iturria:** `[Iturriaren izena, adib. Roboto / Open Sans]`
+* **Izenburuak eta botoiak:** `[Montserrat]`
+* **Azpiizenburuak eta aipuak:** `[Lato]`
+* **Paragrafo nagusiak:** `[Open Sans]`
+* **Taulak, prezioak eta formularioak:** `[Roboto]`
 
 ### 6.3. Ikonoak
 * **Liburutegia:** `[Adib. Lucide React / Heroicons]` — Interfaze osoan estilo homogeneoa mantentzeko.
