@@ -16,11 +16,11 @@
 
 > [!WARNING]
 > Amarillo: Advertencias.
-> # IZAN DITUGUN ARAZOAK
+> ### IZAN DITUGUN ARAZOAK
 
 > [!CAUTION]
 > Rojo: Peligros o errores críticos.
-> # IZAN DITUGUN ERROREAK
+> ## IZAN DITUGUN ERROREAK
 
 
 ```diff
