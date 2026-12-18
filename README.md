@@ -21,18 +21,12 @@
    * [Gure ondorioak, zer ikasi dugu](#gure-ondorioak-zer-ikasi-dugu)
 
 
-| [Pisukide](#-pisukide) | [Proiektuaren Balorazioa eta Ondorioak](#zer-aldatu-dugu-hasierako-planteamendutik) |
+## 📑 Aurkibidea
+
+| 1. [🏠 Pisukide](#-pisukide) | 2. [📝 Proiektuaren Balorazioa eta Ondorioak](#zer-aldatu-dugu-hasierako-planteamendutik) |
 | :--- | :--- |
-| * [Teknologia](#️-teknologia)
-   * [Instalazioa eta Abiaraztea](#-instalazioa-eta-abiaraztea)
-   * [Sarbideak eta Demo Erabiltzaileak](#-sarbideak-eta-demo-erabiltzaileak)
-   * [Bideen Dokumentazioa (Routes)](#️-bideen-dokumentazioa-routes)
-   * [Testak Exekutatu](#-testak-exekutatu) | * [Zer aldatu dugu hasierako planteamendutik](#zer-aldatu-dugu-hasierako-planteamendutik)
-   * [Izan ditugun errore larriak](#izan-ditugun-errore-larriak)
-   * [Izan ditugun arazoak](#izan-ditugun-arazoak)
-   * [Konponketak / Soluzioak](#konponketak--soluzioak)
-   * [Gure ondorioak, zer ikasi dugu](#gure-ondorioak-zer-ikasi-dugu) |
-| Dato 2A | Dato 2B |
+| • [🛠️ Teknologia](#️-teknologia)<br>• [🚀 Instalazioa eta Abiaraztea](#-instalazioa-eta-abiaraztea)<br>• [🔗 Sarbideak eta Demo Erabiltzaileak](#-sarbideak-eta-demo-erabiltzaileak)<br>• [🛣️ Bideen Dokumentazioa (Routes)](#️-bideen-dokumentazioa-routes)<br>• [🧪 Testak Exekutatu](#-testak-exekutatu)<br>• [👥 Taldea](#-taldea) | • [Zer aldatu dugu hasierako planteamendutik](#zer-aldatu-dugu-hasierako-planteamendutik)<br>• [Izan ditugun errore larriak](#izan-ditugun-errore-larriak)<br>• [Izan ditugun arazoak](#izan-ditugun-arazoak)<br>• [Konponketak / Soluzioak](#konponketak--soluzioak)<br>• [Gure ondorioak, zer ikasi dugu](#gure-ondorioak-zer-ikasi-dugu) |
+
 
 
 # 🏠 Pisukide
