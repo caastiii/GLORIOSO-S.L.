@@ -1,5 +1,5 @@
 <h1>
-  <img src="LOGO.png" alt="Logo Glorioso S.L." width="40" align="center" />
+  <img src="LOGO.png" alt="Logo Glorioso S.L." width="90" align="middle" />
   GLORIOSO S.L.
 </h1>
 
