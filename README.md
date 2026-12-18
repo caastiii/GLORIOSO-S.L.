@@ -100,13 +100,17 @@ Aplikazioaren wireframe edo zirriborroak (Figma diseinu-sistemaren oinarria):
 
 ### 6.1. Koloreak
 
-| Kolorea | Hex Kodea | Erabilera |
-| :--- | :--- | :--- |
-| **Nagusia (Primary)** | `#XXXXXX` | Botoi nagusiak, goiburuak eta elementu aktiboak |
-| **Bigarren mailakoa (Secondary)** | `#XXXXXX` | Azpimarrak, etiketak eta bigarren mailako ekintzak |
-| **Atzeko planoa (Background)** | `#XXXXXX` | Orrialdeen fondo orokorra |
-| **Testua (Text)** | `#XXXXXX` | Testu nagusia (WCAG kontraste ratioa $\ge 4.5:1$ bermatuz) |
-| **Egoerak (Arrakasta / Errorea)** | `#XXXXXX` / `#XXXXXX` | Zereginak eginda, saldoak, alertak |
+### Kolore-paleta eta erabilera
+
+| Kolorea | Kodea | Funtzioa webgunean | Non aplikatu |
+| :--- | :--- | :--- | :--- |
+| **Zuria** | `#ffffff` | **Oinarrizko atzeko planoa (% 60)** | Orriaren atzeko plano nagusia eta testua hondo ilunen gainean. |
+| **Urdin korporatiboa** | `#193b6a` | **Egitura eta izenburuak (% 30)** | Izenburu nagusiak (H1, H2), goiko nabigazio-barra eta ertz nabarmenak. |
+| **Urdin oso iluna** | `#0b2540` | **Irakurketa eta itxiera** | Paragrafo luzeak (beltz puruak baino gutxiago nekatzen du) eta orri-oina (*footer*). |
+| **Urdin zian bizia** | `#3fb4e5` | **Azentua eta ekintza (% 10)** | Botoi nagusiak (CTA), estekak, ikono garrantzitsuak eta hautatutako elementuak. |
+| **Urdin argi leuna** *(Extra)* | `#dbebfa` | **Atal alternoen hondoa** | Testigantza-eremuak, informazio-kutxak edo txandakako atalen atzeko planoak. |
+| **Urdin ertaina** *(Extra)* | `#306a9a` | **Interakzioa (*Hover*)** | Sagua botoien gainetik pasatzean hartzen duten kolorea eta bigarren mailako ikonoak. |
+
 
 ### 6.2. Tipografia
 * **Izenburuak eta botoiak:** `[Montserrat]`
