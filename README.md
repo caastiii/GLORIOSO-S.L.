@@ -37,30 +37,30 @@
 16. [Kudeaketa eta Diseinu Estekak](#16-kudeaketa-eta-diseinu-estekak)
 17. [Bibliografia eta webgrafia](#17-bibliografia-eta-webgrafia)
 
-
-
-
-
-
 ---
 
 # 🏠 Pisukide
 
+## 1. Sarrera
 Unibertsitateko ikasleek pisu partekatuetan dituzten eguneroko zereginak, gastuak eta koordinazioa modu bateratuan kudeatzeko web aplikazio integrala. *(3 kideko taldea garenez, aukerako istorio guztiak —PK-16tik PK-20ra— garatuko ditugu).*
 
-## 🔗 Kudeaketa eta Diseinu Estekak
-* **GitHub Projects (Backlog eta Taula):** `[Sartu GitHub Projects-en esteka]`
-* **Figma (Diseinu-sistema eta Prototipoa):** `[Sartu Figmako esteka]`
-* **Dokumentazioa eta Aktak:** `/docs` karpetan eskuragarri.
+* **Zereginak:** Etxeko garbiketa eta mantentze txandak.
+* **Gastuak eta Ordainketak:** Erosketak eta fakturak modu garden eta eraginkorrean banatzea.
+* **Koordinazio orokorra:** Pisukideen arteko komunikazioa, erosketa-zerrenda eta iragarki-taula.
 
-## 🛠️ Teknologia
-* **Frontend:** React + Inertia.js
-* **Backend:** Laravel
-* **ERP / Datu-basea:** Odoo (`pisukide_oinarria`, `pisukide_zereginak`, `pisukide_gastuak`)
-* **Azpiegitura eta Garapen-ingurunea:** Docker, Docker Compose eta AWS (S3tik aurrera)
-* **Testak:** Pest (Laravel) & Vitest + React Testing Library (React)
+---
 
-## 🔄 Taldearen Antolaketa (Scrum)
+## 2. User profila
+Aplikazioaren erabiltzaile nagusiak **pisu partekatuetan bizi diren unibertsitateko ikasleak** dira. 
+* **Beharrak:** Etxeko zereginen banaketa justua, gastu partekatuen kontrol argia (nork nori zenbat zor dion jakitea) eta etxebizitzaren kudeaketa zentralizatua mugikorretik zein ordenagailutik.
+* **Erabiltzaile profilak / Rolak:**
+  * **Pisukide administratzailea (Sortzailea):** Pisua sortzen du, gonbidapenak kudeatzen ditu eta zeregin/gastu orokorrak konfiguratzen ditu.
+  * **Pisukide arrunta:** Pisura batzen da, bere zereginak eginda markatzen ditu eta gastuak erregistratzen ditu.
+  * **Bisitaria (Erregistratu gabea):** Hasiera-orria, lege-informazioa eta *Pisukide bila* iragarkiak kontsulta ditzake.
+
+---
+
+## 3. Taldearen Antolaketa (Scrum)
 Astero **Scrum Master** rola txandakatzen dugu (daily-a gidatu, taula eguneratu eta asteko akta idazteko):
 
 | Sprinta | Datak | Scrum Master |
@@ -74,7 +74,105 @@ Astero **Scrum Master** rola txandakatzen dugu (daily-a gidatu, taula eguneratu 
 
 > **AA (Adimen Artifiziala) erabilera:** Erronkako semaforo-arauak jarraitzen ditugu (S0-S1 berdean soilik; S2tik aurrera horia PR bakoitzean erregistratuta).
 
-## 🚀 Instalazioa eta Abiaraztea
+---
+
+## 4. Nabigazio mapa
+*(Sartu hemen aplikazioaren orrialdeen arteko fluxua eta hierarkia erakusten duen diagrama edo irudia)*
+
+![Nabigazio mapa](./docs/images/nabigazio-mapa.png)
+
+---
+
+## 5. Krokisa
+Aplikazioaren wireframe edo zirriborroak (Figma diseinu-sistemaren oinarria):
+
+### 5.1. Mobila
+*(Sartu hemen mugikorrerako diseinatutako pantailen krokisen irudiak)*
+![Krokisa Mobila](./docs/images/krokisa-mobila.png)
+
+### 5.2. Eskritorioa
+*(Sartu hemen ordenagailurako diseinatutako pantailen krokisen irudiak)*
+![Krokisa Eskritorioa](./docs/images/krokisa-eskritorioa.png)
+
+---
+
+## 6. Estilo gida
+
+### 6.1. Koloreak
+
+| Kolorea | Hex Kodea | Erabilera |
+| :--- | :--- | :--- |
+| **Nagusia (Primary)** | `#XXXXXX` | Botoi nagusiak, goiburuak eta elementu aktiboak |
+| **Bigarren mailakoa (Secondary)** | `#XXXXXX` | Azpimarrak, etiketak eta bigarren mailako ekintzak |
+| **Atzeko planoa (Background)** | `#XXXXXX` | Orrialdeen fondo orokorra |
+| **Testua (Text)** | `#XXXXXX` | Testu nagusia (WCAG kontraste ratioa $\ge 4.5:1$ bermatuz) |
+| **Egoerak (Arrakasta / Errorea)** | `#XXXXXX` / `#XXXXXX` | Zereginak eginda, saldoak, alertak |
+
+### 6.2. Tipografia
+* **Izenburuetarako iturria:** `[Iturriaren izena, adib. Inter / Poppins]`
+* **Gorputzeko testuetarako iturria:** `[Iturriaren izena, adib. Roboto / Open Sans]`
+
+### 6.3. Ikonoak
+* **Liburutegia:** `[Adib. Lucide React / Heroicons]` — Interfaze osoan estilo homogeneoa mantentzeko.
+
+### 6.4. Botoiak
+* **Botoi nagusia (Primary):** Beteta, ertz biribilduekin eta `focus-visible` egoera argiarekin teklatu bidezko nabigaziorako.
+* **Botoi sekundarioa (Secondary / Outline):** Ertzarekin, ezeztatzeko edo bigarren mailako ekintzetarako.
+
+### 6.5. Irudiak
+* Formatu optimizatuak (`.webp` / `.svg`) errendimendua (Core Web Vitals) bermatzeko.
+* Irudi guztiek `alt` atributu deskribatzailea dute irisgarritasuna betetzeko.
+
+---
+
+## 7. Prototipoa
+Figman garatutako diseinu interaktiboa eta osagaien sistema:
+* 🔗 **Figma Prototipo Interaktiboa:** `[Sartu hemen Figmako prototipoaren esteka zuzena]`
+
+---
+
+## 8. Teknologia
+* **Frontend:** React + Inertia.js
+* **Backend:** Laravel
+* **ERP / Datu-basea:** Odoo (`pisukide_oinarria`, `pisukide_zereginak`, `pisukide_gastuak`)
+* **Azpiegitura eta Garapen-ingurunea:** Docker, Docker Compose eta AWS (S3tik aurrera)
+* **Testak:** Pest (Laravel) & Vitest + React Testing Library (React)
+
+---
+
+## 9. Bideen Dokumentazioa (Routes)
+*(Sprint bakoitzeko Planning-ean diseinatutako bideak hemen eguneratuko dira)*
+
+| Sprint | Metodoa | Bidea (URL) | Inertia Orria | Props-ak | Odoo Modelo / Metodoa |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `S1` | `GET` | `/` | `Welcome` | `-` | `-` |
+| `S1` | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` |
+
+---
+
+## 10. Irisgarritasuna
+Webgunea **WCAG 2.1 AA** eta **RD 1112/2018** araudiei jarraituz garatu da:
+* **Teklatu bidezko nabigazioa eta fokua:** Elementu interaktibo guztiak `Tab` teklarekin eskuragarri daude eta fokuaren adierazle bisual argia dute.
+* **Semantika eta egitura:** Izenburuen hierarkia logikoa (`h1` - `h6`) eta formularioetako `label` etiketak behar bezala lotuta.
+* **Kontrastea eta multimedia:** Kolore-kontraste egokia eta irudi guztietan `alt` testu alternatiboak.
+* **Auditoria:** Lighthouse irisgarritasun puntuazioa **$\ge 90$** eta taldeen arteko auditoria gurutzatua eginda (Sprint 5).
+
+---
+
+## 11. Testak eta Kalitate-kontrolak
+* **Backend testak (Pest + `assertInertia`):**
+  ```bash
+  docker compose exec app php artisan test
+  ```
+* **Frontend testak (Vitest + React Testing Library):**
+  ```bash
+  docker compose exec app npm run test
+  ```
+* **SEO eta Errendimendua:** Orrialde publikoetan Lighthouse SEO $\ge 90$, `robots.txt`, `sitemap.xml`, datu egituratuak (JSON-LD) eta Core Web Vitals optimizatuta.
+
+---
+
+## 12. Instalazioa eta Abiaraztea
 *(Sprint 1etik aurrera exekutagarri — instalazio garbi batetik abiatuta)*
 
 1. **Errepositorioa klonatu:**
@@ -98,48 +196,30 @@ Astero **Scrum Master** rola txandakatzen dugu (daily-a gidatu, taula eguneratu 
    # [Sartu hemen zuen docker compose exec komandoa Odoo moduluak eguneratzeko]
    ```
 
-## 🌐 Sarbideak eta Demo Erabiltzaileak
+---
+
+## 13. Sarbideak eta Demo Erabiltzaileak (Demo)
 * **Web Aplikazioa (Lokal):** `http://localhost:8000`
 * **Odoo Panela (Lokal):** `http://localhost:8069`
 * **AWS Produkzioa (S3tik aurrera):** `[Sartu AWS-ko URL publikoa]`
 * **Demo erabiltzailea:** `[Sartu demo emaila]` / `[Sartu demo pasahitza]`
 
-## 🛣️ Bideen Dokumentazioa (Routes)
-*(Sprint bakoitzeko Planning-ean diseinatutako bideak hemen eguneratuko dira)*
-
-| Sprint | Metodoa | Bidea (URL) | Inertia Orria | Props-ak | Odoo Modelo / Metodoa |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| `S1` | `GET` | `/` | `Welcome` | `-` | `-` |
-| `S1` | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` |
-
-## 🧪 Testak eta Kalitate-kontrolak
-* **Backend testak (Pest + `assertInertia`):**
-  ```bash
-  docker compose exec app php artisan test
-  ```
-* **Frontend testak (Vitest + React Testing Library):**
-  ```bash
-  docker compose exec app npm run test
-  ```
-* **Irisgarritasuna eta SEO:** WCAG (RD 1112/2018) irizpideak betetzen ditu (Lighthouse Irisgarritasuna $\ge 90$ eta SEO $\ge 90$).
-
 ---
 
-# 📝 Proiektuaren Balorazioa eta Ondorioak
+## 14. Proiektuaren Balorazioa eta Ondorioak
 *(Atal hau erronkan zehar eta Sprint 5eko itxieran osatuko dugu)*
 
 > [!IMPORTANT]
-> ## Zer aldatu dugu hasierako planteamendutik
+> ### 14.1. Zer aldatu dugu hasierako planteamendutik
 > * [Idatzi hemen aurreproiektutik azken bertsiora egindako aldaketa nagusiak]
 
 > [!CAUTION]
-> ## Izan ditugun arazo eta erroreak
+> ### 14.2. Izan ditugun arazo eta erroreak
 > * [Idatzi hemen garapenean zehar sortutako blokeo edo errore garrantzitsuenak]
 
 > [!TIP]
-> ## Konponketak eta soluzioak
+> ### 14.3. Konponketak eta soluzioak
 > * [Azaldu hemen aurreko arazoei nola egin diezun aurre]
 
 > [!NOTE]
-> ## Gure ondorioak: zer ikasi dugu
-> * [Laburbildu hemen talde mailan eta teknikoki ikasitakoa]
+> ### 14.4. Gure ondorioak: zer ikasi dugu
