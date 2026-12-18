@@ -27,7 +27,4 @@
 
 
 
-| Tecnología | Nivel |
-| :--- | :--- |
-| Python | ![Python](https://shields.io) |
-| HTML | ![HTML](https://shields.io) |
+$${\color{red}Texto \space en \space rojo} \space y \space {\color{blue}texto \space en \space azul}$$
