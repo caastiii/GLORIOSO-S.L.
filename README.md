@@ -17,8 +17,9 @@
 > [!WARNING]
 > Amarillo: Advertencias.
 
-> [!IZAN DITUGUN ERROREAK]
+> [!CAUTION]
 > Rojo: Peligros o errores críticos.
+
 
 ```diff
 + Este texto aparecerá con fondo/letra verde
