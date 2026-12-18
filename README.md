@@ -9,10 +9,6 @@
 > Azul: Información destacada.
 > ## ZER IKASI DUGU
 
-> [!TIP]
-> Verde: Consejos útiles.
-> ## KONPONKETAK / SOLUZIOAK
-
 > [!IMPORTANT]
 > Morado: Datos clave.
 > ## ZER ALDATU DUGU HASIERAKO PLANTEAMENDUTIK
@@ -24,6 +20,10 @@
 > [!CAUTION]
 > Rojo: Peligros o errores críticos.
 > ## IZAN DITUGUN ERRORE LARRIAK
+
+> [!TIP]
+> Verde: Consejos útiles.
+> ## KONPONKETAK / SOLUZIOAK
 
 
 ```diff
