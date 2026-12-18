@@ -10,19 +10,21 @@
 
 ## Aurkibidea
 
+## Aurkibidea
+
 1. [Sarrera](#1-sarrera)
 2. [User profila](#2-user-profila)
 3. [Taldearen Antolaketa (Scrum)](#3-taldearen-antolaketa-scrum)
 4. [Nabigazio mapa](#4-nabigazio-mapa)
 5. [Krokisa](#5-krokisa)
-   1. [Mobila](#1-mobila)
-   2. [Eskritorioa](#2-eskritorioa)
+   - [5.1. Mobila](#51-mobila)
+   - [5.2. Eskritorioa](#52-eskritorioa)
 6. [Estilo gida](#6-estilo-gida)
-   1. [Koloreak](#1-koloreak)
-   2. [Tipografia](#2-tipografia)
-   3. [Ikonoak](#3-ikonoak)
-   4. [Botoiak](#4-botoiak)
-   5. [Irudiak](#5-irudiak)
+   - [6.1. Koloreak](#61-koloreak)
+   - [6.2. Tipografia](#62-tipografia)
+   - [6.3. Ikonoak](#63-ikonoak)
+   - [6.4. Botoiak](#64-botoiak)
+   - [6.5. Irudiak](#65-irudiak)
 7. [Prototipoa](#7-prototipoa)
 8. [Teknologia](#8-teknologia)
 9. [Bideen Dokumentazioa (Routes)](#9-bideen-dokumentazioa-routes)
@@ -31,13 +33,14 @@
 12. [Instalazioa eta Abiaraztea](#12-instalazioa-eta-abiaraztea)
 13. [Sarbideak eta Demo Erabiltzaileak (Demo)](#13-sarbideak-eta-demo-erabiltzaileak-demo)
 14. [Proiektuaren Balorazioa eta Ondorioak](#14-proiektuaren-balorazioa-eta-ondorioak)
-    1. [Zer aldatu dugu hasierako planteamendutik](#1-zer-aldatu-dugu-hasierako-planteamendutik)
-    2. [Izan ditugun arazo eta erroreak](#2-izan-ditugun-arazo-eta-erroreak)
-    3. [Konponketak eta soluzioak](#3-konponketak-eta-soluzioak)
-    4. [Gure ondorioak: zer ikasi dugu](#4-gure-ondorioak-zer-ikasi-dugu)
+    - [14.1. Zer aldatu dugu hasierako planteamendutik](#141-zer-aldatu-dugu-hasierako-planteamendutik)
+    - [14.2. Izan ditugun arazo eta erroreak](#142-izan-ditugun-arazo-eta-erroreak)
+    - [14.3. Konponketak eta soluzioak](#143-konponketak-eta-soluzioak)
+    - [14.4. Gure ondorioak: zer ikasi dugu](#144-gure-ondorioak-zer-ikasi-dugu)
 15. [Edukien lizentzia](#15-edukien-lizentzia)
 16. [Kudeaketa eta Diseinu Estekak](#16-kudeaketa-eta-diseinu-estekak)
 17. [Bibliografia eta webgrafia](#17-bibliografia-eta-webgrafia)
+
 
 
 ---
