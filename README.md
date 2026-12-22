@@ -20,32 +20,21 @@
 
 1. [Sarrera](#1-sarrera)
 2. [User profila](#2-user-profila)
-3. [Taldearen Antolaketa (Scrum)](#3-taldearen-antolaketa-scrum)
-4. [Nabigazio mapa](#4-nabigazio-mapa)
-5. [Krokisa](#5-krokisa)<br>
+3. [Nabigazio mapa](#4-nabigazio-mapa)
+4. [Krokisa](#5-krokisa)<br>
    &nbsp;&nbsp;&nbsp;&nbsp;5.1. [Mobila](#51-mobila)<br>
    &nbsp;&nbsp;&nbsp;&nbsp;5.2. [Eskritorioa](#52-eskritorioa)
-6. [Estilo gida](#6-estilo-gida)<br>
+5. [Estilo gida](#6-estilo-gida)<br>
    &nbsp;&nbsp;&nbsp;&nbsp;6.1. [Koloreak](#61-koloreak)<br>
    &nbsp;&nbsp;&nbsp;&nbsp;6.2. [Tipografia](#62-tipografia)<br>
    &nbsp;&nbsp;&nbsp;&nbsp;6.3. [Ikonoak](#63-ikonoak)<br>
    &nbsp;&nbsp;&nbsp;&nbsp;6.4. [Botoiak](#64-botoiak)<br>
    &nbsp;&nbsp;&nbsp;&nbsp;6.5. [Irudiak](#65-irudiak)
-7. [Prototipoa](#7-prototipoa)
-8. [Teknologia](#8-teknologia)
-9. [Bideen Dokumentazioa (Routes)](#9-bideen-dokumentazioa-routes)
-10. [Irisgarritasuna](#10-irisgarritasuna)
-11. [Testak eta Kalitate-kontrolak](#11-testak-eta-kalitate-kontrolak)
-12. [Instalazioa eta Abiaraztea](#12-instalazioa-eta-abiaraztea)
-13. [Sarbideak eta Demo Erabiltzaileak (Demo)](#13-sarbideak-eta-demo-erabiltzaileak-demo)
-14. [Proiektuaren Balorazioa eta Ondorioak](#14-proiektuaren-balorazioa-eta-ondorioak)<br>
-    &nbsp;&nbsp;&nbsp;&nbsp;14.1. [Zer aldatu dugu hasierako planteamendutik](#141-zer-aldatu-dugu-hasierako-planteamendutik)<br>
-    &nbsp;&nbsp;&nbsp;&nbsp;14.2. [Izan ditugun arazo eta erroreak](#142-izan-ditugun-arazo-eta-erroreak)<br>
-    &nbsp;&nbsp;&nbsp;&nbsp;14.3. [Konponketak eta soluzioak](#143-konponketak-eta-soluzioak)<br>
-    &nbsp;&nbsp;&nbsp;&nbsp;14.4. [Gure ondorioak: zer ikasi dugu](#144-gure-ondorioak-zer-ikasi-dugu)
-15. [Edukien lizentzia](#15-edukien-lizentzia)
-16. [Kudeaketa eta Diseinu Estekak](#16-kudeaketa-eta-diseinu-estekak)
-17. [Bibliografia eta webgrafia](#17-bibliografia-eta-webgrafia)
+6. [Prototipoa](#7-prototipoa)
+7. [Teknologia](#8-teknologia)
+8. [Irisgarritasuna](#10-irisgarritasuna)
+9. [Edukien lizentzia](#15-edukien-lizentzia)
+10. [Bibliografia eta webgrafia](#17-bibliografia-eta-webgrafia)
 
 ---
 
