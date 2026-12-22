@@ -62,24 +62,7 @@ Aplikazioaren erabiltzaile nagusiak **pisu partekatuetan bizi diren unibertsitat
 
 ---
 
-## 3. Taldearen Antolaketa (Scrum)
-
-Astero **Scrum Master** rola txandakatzen dugu (daily-a gidatu, taula eguneratu eta asteko akta idazteko):
-
-| Sprinta                       | Datak          | Scrum Master            |
-| :---------------------------- | :------------- | :---------------------- |
-| **Sprint 0** (Aurreproiektua) | Abe 18 - Urt 8 | `[Taldekidearen izena]` |
-| **Sprint 1**                  | Urt 11 - 15    | `[Taldekidearen izena]` |
-| **Sprint 2**                  | Urt 18 - 22    | `[Taldekidearen izena]` |
-| **Sprint 3**                  | Urt 25 - 29    | `[Taldekidearen izena]` |
-| **Sprint 4**                  | Ots 1 - 5      | `[Taldekidearen izena]` |
-| **Sprint 5** (Itxiera)        | Ots 18 - 19    | `[Taldekidearen izena]` |
-
-> **AA (Adimen Artifiziala) erabilera:** Erronkako semaforo-arauak jarraitzen ditugu (S0-S1 berdean soilik; S2tik aurrera horia PR bakoitzean erregistratuta).
-
----
-
-## 4. Nabigazio mapa
+## 3. Nabigazio mapa
 
 _(Sartu hemen aplikazioaren orrialdeen arteko fluxua eta hierarkia erakusten duen diagrama edo irudia)_
 
@@ -87,25 +70,25 @@ _(Sartu hemen aplikazioaren orrialdeen arteko fluxua eta hierarkia erakusten due
 
 ---
 
-## 5. Krokisa
+## 4. Krokisa
 
 Aplikazioaren wireframe edo zirriborroak (Figma diseinu-sistemaren oinarria):
 
-### 5.1. Mobila
+### 4.1. Mobila
 
 _(Sartu hemen mugikorrerako diseinatutako pantailen krokisen irudiak)_
 ![Krokisa Mobila](./docs/images/krokisa-mobila.png)
 
-### 5.2. Eskritorioa
+### 4.2. Eskritorioa
 
 _(Sartu hemen ordenagailurako diseinatutako pantailen krokisen irudiak)_
 ![Krokisa Eskritorioa](./docs/images/krokisa-eskritorioa.png)
 
 ---
 
-## 6. Estilo gida
+## 5. Estilo gida
 
-### 6.1. Koloreak
+### 5.1. Koloreak
 
 ### Kolore-paleta eta erabilera
 
@@ -118,30 +101,31 @@ _(Sartu hemen ordenagailurako diseinatutako pantailen krokisen irudiak)_
 | <img src="images/%23dbebfa.png">   | `#dbebfa` | **Atal alternoen hondoa**           | Testigantza-eremuak, informazio-kutxak edo txandakako atalen atzeko planoak.         |
 | <img src="images/%23306a9a.png">   | `#306a9a` | **Interakzioa (_Hover_)**           | Sagua botoien gainetik pasatzean hartzen duten kolorea eta bigarren mailako ikonoak. |
 
-### 6.2. Tipografia
+### 5.2. Tipografia
 
 - **Izenburuak eta botoiak:** `[Montserrat]`
 - **Azpiizenburuak eta aipuak:** `[Lato]`
 - **Paragrafo nagusiak:** `[Open Sans]`
 - **Taulak, prezioak eta formularioak:** `[Roboto]`
 
-### 6.3. Ikonoak
+### 5.3. Ikonoak
 
 - **Liburutegia:** `[Adib. Lucide React / Heroicons]` — Interfaze osoan estilo homogeneoa mantentzeko.
 
-### 6.4. Botoiak
+### 5.4. Botoiak
 
 - **Botoi nagusia (Primary):** Beteta, ertz biribilduekin eta `focus-visible` egoera argiarekin teklatu bidezko nabigaziorako.
 - **Botoi sekundarioa (Secondary / Outline):** Ertzarekin, ezeztatzeko edo bigarren mailako ekintzetarako.
 
-### 6.5. Irudiak
+### 5.5. Irudiak
 
 - Formatu optimizatuak (`.webp` / `.svg`) errendimendua (Core Web Vitals) bermatzeko.
 - Irudi guztiek `alt` atributu deskribatzailea dute irisgarritasuna betetzeko.
+- AA-kin egindako irudiak txertatuko ditugu.
 
 ---
 
-## 7. Prototipoa
+## 6. Prototipoa
 
 Figman garatutako diseinu interaktiboa eta osagaien sistema:
 
@@ -149,7 +133,7 @@ Figman garatutako diseinu interaktiboa eta osagaien sistema:
 
 ---
 
-## 8. Teknologia
+## 7. Teknologia
 
 - **Frontend:** React + Inertia.js
 - **Backend:** Laravel
@@ -159,7 +143,7 @@ Figman garatutako diseinu interaktiboa eta osagaien sistema:
 
 ---
 
-## 9. Irisgarritasuna
+## 8. Irisgarritasuna
 
 Webgunea **WCAG 2.1 AA** eta **RD 1112/2018** araudiei jarraituz garatu da:
 
@@ -170,7 +154,7 @@ Webgunea **WCAG 2.1 AA** eta **RD 1112/2018** araudiei jarraituz garatu da:
 
 ---
 
-## 10. Testak eta Kalitate-kontrolak
+## 9. Testak eta Kalitate-kontrolak
 
 - **Backend testak (Pest + `assertInertia`):**
   ```bash
@@ -184,7 +168,7 @@ Webgunea **WCAG 2.1 AA** eta **RD 1112/2018** araudiei jarraituz garatu da:
 
 ---
 
-## 11. Instalazioa eta Abiaraztea
+## 10. Instalazioa eta Abiaraztea
 
 _(Sprint 1etik aurrera exekutagarri — instalazio garbi batetik abiatuta)_
 
@@ -214,7 +198,7 @@ _(Sprint 1etik aurrera exekutagarri — instalazio garbi batetik abiatuta)_
 
 ---
 
-## 12. Sarbideak eta Demo Erabiltzaileak (Demo)
+## 11. Sarbideak eta Demo Erabiltzaileak (Demo)
 
 - **Web Aplikazioa (Lokal):** `http://localhost:8000`
 - **Odoo Panela (Lokal):** `http://localhost:8069`
@@ -223,28 +207,28 @@ _(Sprint 1etik aurrera exekutagarri — instalazio garbi batetik abiatuta)_
 
 ---
 
-## 13. Proiektuaren Balorazioa eta Ondorioak
+## 12. Proiektuaren Balorazioa eta Ondorioak
 
 _(Atal hau erronkan zehar eta Sprint 5eko itxieran osatuko dugu)_
 
 > [!IMPORTANT]
 >
-> ### 13.1. Zer aldatu dugu hasierako planteamendutik
+> ### 12.1. Zer aldatu dugu hasierako planteamendutik
 >
 > - [Idatzi hemen aurreproiektutik azken bertsiora egindako aldaketa nagusiak]
 
 > [!CAUTION]
 >
-> ### 13.2. Izan ditugun arazo eta erroreak
+> ### 12.2. Izan ditugun arazo eta erroreak
 >
 > - [Idatzi hemen garapenean zehar sortutako blokeo edo errore garrantzitsuenak]
 
 > [!TIP]
 >
-> ### 13.3. Konponketak eta soluzioak
+> ### 12.3. Konponketak eta soluzioak
 >
 > - [Azaldu hemen aurreko arazoei nola egin diezun aurre]
 
 > [!NOTE]
 >
-> ### 13.4. Gure ondorioak: zer ikasi dugu
+> ### 12.4. Gure ondorioak: zer ikasi dugu
