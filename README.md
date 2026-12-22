@@ -22,14 +22,14 @@
 2. [User profila](#2-user-profila)
 3. [Nabigazio mapa](#4-nabigazio-mapa)
 4. [Krokisa](#5-krokisa)<br>
-   &nbsp;&nbsp;&nbsp;&nbsp;5.1. [Mobila](#51-mobila)<br>
-   &nbsp;&nbsp;&nbsp;&nbsp;5.2. [Eskritorioa](#52-eskritorioa)
+   &nbsp;&nbsp;&nbsp;&nbsp;4.1. [Mobila](#51-mobila)<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;4.2. [Eskritorioa](#52-eskritorioa)
 5. [Estilo gida](#6-estilo-gida)<br>
-   &nbsp;&nbsp;&nbsp;&nbsp;6.1. [Koloreak](#61-koloreak)<br>
-   &nbsp;&nbsp;&nbsp;&nbsp;6.2. [Tipografia](#62-tipografia)<br>
-   &nbsp;&nbsp;&nbsp;&nbsp;6.3. [Ikonoak](#63-ikonoak)<br>
-   &nbsp;&nbsp;&nbsp;&nbsp;6.4. [Botoiak](#64-botoiak)<br>
-   &nbsp;&nbsp;&nbsp;&nbsp;6.5. [Irudiak](#65-irudiak)
+   &nbsp;&nbsp;&nbsp;&nbsp;5.1. [Koloreak](#61-koloreak)<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;5.2. [Tipografia](#62-tipografia)<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;5.3. [Ikonoak](#63-ikonoak)<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;5.4. [Botoiak](#64-botoiak)<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;5.5. [Irudiak](#65-irudiak)
 6. [Prototipoa](#7-prototipoa)
 7. [Teknologia](#8-teknologia)
 8. [Irisgarritasuna](#10-irisgarritasuna)
